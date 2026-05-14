@@ -1,0 +1,10 @@
+[2026-05-12 22:04:35,123] ERROR - Log file not found: auth.log
+[2026-05-12 22:04:35,130] INFO - Realtime monitoring started
+[2026-05-12 22:05:14,379] INFO - Failed login detected | IP=192.168.1.10 Count=1
+[2026-05-12 22:05:14,379] INFO - Failed login detected | IP=192.168.1.10 Count=2
+[2026-05-12 22:05:14,379] INFO - Failed login detected | IP=192.168.1.10 Count=3
+[2026-05-12 22:05:14,383] INFO - Failed login detected | IP=192.168.1.10 Count=4
+[2026-05-12 22:05:14,383] INFO - Failed login detected | IP=192.168.1.10 Count=5
+[2026-05-12 22:05:14,383] WARNING - Brute force detected | IP=192.168.1.10 Attempts=5
+[2026-05-12 22:05:14,386] INFO - Realtime monitoring started
+[2026-05-12 22:07:03,464] INFO - Shutdown complete | IPs=1 Blocked=0 Alerts=1

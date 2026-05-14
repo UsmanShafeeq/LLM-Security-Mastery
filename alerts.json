@@ -1,0 +1,9 @@
+[
+    {
+        "ip": "192.168.1.10",
+        "attempts": 5,
+        "timestamp": 1778605514,
+        "severity": "high",
+        "type": "bruteforce"
+    }
+]
